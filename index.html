@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обменник — Конвертер валют</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img.jpg">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">↗</div>
+            <span>exchange<span class="orange">.</span></span>
+        </div>
+
+        <nav>
+            <a href="#converter">Конвертер</a>
+            <a href="#rates">Курсы валют</a>
+            <a href="#about">О сервисе</a>
+        </nav>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            Онлайн-курсы
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-label">
+                <span class="status-dot"></span>
+                ПРОСТОЙ ОБМЕН ВАЛЮТ
+            </div>
+
+            <h1>
+                Обменивайте валюты<br>
+                <span>быстро и удобно.</span>
+            </h1>
+
+            <p>
+                Узнавайте актуальные курсы и конвертируйте
+                валюты в несколько кликов.
+            </p>
+        </section>
+
+        <section class="main-grid" id="converter">
+
+            <div class="converter-card">
+                <div class="card-heading">
+                    <div>
+                        <span class="section-number">01 / CONVERTER</span>
+                        <h2>Конвертер валют</h2>
+                    </div>
+                    <div class="heading-icon">⇄</div>
+                </div>
+
+                <div class="currency-box">
+                    <div class="currency-top">
+                        <label>У меня есть</label>
+                        <span>Отдаю</span>
+                    </div>
+
+                    <div class="currency-input">
+                        <input type="number" id="amount" value="100" min="0">
+                        <select id="fromCurrency">
+                            <option value="USD">🇺🇸 USD</option>
+                            <option value="EUR">🇪🇺 EUR</option>
+                            <option value="GBP">🇬🇧 GBP</option>
+                            <option value="JPY">🇯🇵 JPY</option>
+                            <option value="RUB">🇷🇺 RUB</option>
+                            <option value="KGS">🇰🇬 KGS</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="swap-row">
+                    <div class="swap-line"></div>
+                    <button id="swapButton" class="swap-button" title="Поменять валюты">
+                        ⇅
+                    </button>
+                    <div class="swap-line"></div>
+                </div>
+
+                <div class="currency-box">
+                    <div class="currency-top">
+                        <label>Я получу</label>
+                        <span>Получаю</span>
+                    </div>
+
+                    <div class="currency-input">
+                        <div class="result" id="result">Загрузка...</div>
+                        <select id="toCurrency">
+                            <option value="EUR">🇪🇺 EUR</option>
+                            <option value="USD">🇺🇸 USD</option>
+                            <option value="GBP">🇬🇧 GBP</option>
+                            <option value="JPY">🇯🇵 JPY</option>
+                            <option value="RUB">🇷🇺 RUB</option>
+                            <option value="KGS">🇰🇬 KGS</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="rate-info">
+                    <span class="rate-icon">↗</span>
+                    <span id="rateText">Получение курса...</span>
+                </div>
+
+                <button class="convert-button" id="convertButton">
+                    Конвертировать <span>→</span>
+                </button>
+
+                <div class="quick-amounts">
+                    <span>Быстрая сумма:</span>
+                    <button class="quick-btn" data-amount="100">100</button>
+                    <button class="quick-btn" data-amount="500">500</button>
+                    <button class="quick-btn" data-amount="1000">1 000</button>
+                    <button class="quick-btn" data-amount="5000">5 000</button>
+                </div>
+
+                <div class="error-message" id="errorMessage"></div>
+            </div>
+
+            <div class="rates-card" id="rates">
+                <div class="card-heading">
+                    <div>
+                        <span class="section-number">02 / MARKET</span>
+                        <h2>Курсы валют</h2>
+                    </div>
+                    <div class="heading-icon">↗</div>
+                </div>
+
+                <p class="rates-description">
+                    Стоимость основных валют относительно USD.
+                </p>
+
+                <div class="rates-list" id="ratesList">
+                    <div class="loading">Загружаем курсы...</div>
+                </div>
+
+                <div class="rates-footer">
+                    <span class="status-dot"></span>
+                    <span id="updateTime">Обновление данных...</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-section" id="about">
+            <div>
+                <span class="section-number">03 / ABOUT</span>
+                <h2>Всё под контролем.</h2>
+                <p>
+                    Сервис использует внешний API для получения
+                    опубликованных обменных курсов.
+                </p>
+            </div>
+
+            <div class="bottom-stat">
+                <span>01</span>
+                <p>Бесплатный доступ</p>
+            </div>
+
+            <div class="bottom-stat">
+                <span>02</span>
+                <p>Автоматическое обновление</p>
+            </div>
+
+            <div class="bottom-stat">
+                <span>03</span>
+                <p>Простая конвертация</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">
+            <div class="logo-icon">↗</div>
+            <span>exchange<span class="orange">.</span></span>
+        </div>
+
+        <p>© 2026 Exchange. Учебный проект.</p>
+        <p>Курсы предоставляются Frankfurter API.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

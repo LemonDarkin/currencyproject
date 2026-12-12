@@ -1,0 +1,508 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #F7F4EE;
+    color: #1A1715;
+}
+
+.header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #E8E2D9;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    background: #F47A42;
+    color: white;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.orange {
+    color: #F47A42;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #77716A;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #F47A42;
+}
+
+.header-status {
+    font-size: 13px;
+    color: #77716A;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #5DA875;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.hero {
+    margin-bottom: 45px;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #F47A42;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #F47A42;
+}
+
+.hero p {
+    margin-top: 20px;
+    color: #827B73;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 470px;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.converter-card,
+.rates-card {
+    background: white;
+    border: 1px solid #ECE7DF;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 10px 35px rgba(30, 20, 10, 0.025);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-number {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    color: #F47A42;
+    font-weight: 700;
+}
+
+.card-heading h2 {
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+.heading-icon {
+    width: 43px;
+    height: 43px;
+    background: #FFF1E9;
+    color: #F47A42;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.currency-box {
+    background: #FAF9F6;
+    border: 1px solid #EEEAE3;
+    border-radius: 13px;
+    padding: 18px;
+}
+
+.currency-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 13px;
+    color: #888078;
+    font-size: 12px;
+}
+
+.currency-top span {
+    color: #F47A42;
+}
+
+.currency-input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.currency-input input,
+.result {
+    width: 60%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    color: #1A1715;
+}
+
+.result {
+    overflow-wrap: anywhere;
+}
+
+.currency-input select {
+    width: 115px;
+    border: 1px solid #E9E3DB;
+    background: white;
+    border-radius: 9px;
+    padding: 12px 5px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    outline: none;
+}
+
+.swap-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 12px 0;
+}
+
+.swap-line {
+    flex: 1;
+    height: 1px;
+    background: #ECE7DF;
+}
+
+.swap-button {
+    width: 37px;
+    height: 37px;
+    border: 1px solid #F2D9CA;
+    background: #FFF1E9;
+    color: #F47A42;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.swap-button:hover {
+    background: #F47A42;
+    color: white;
+    transform: rotate(180deg);
+}
+
+.rate-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #888078;
+}
+
+.rate-icon {
+    color: #F47A42;
+    font-size: 17px;
+}
+
+.convert-button {
+    width: 100%;
+    height: 54px;
+    background: #F47A42;
+    color: white;
+    border: none;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.convert-button:hover {
+    background: #DF6530;
+    transform: translateY(-2px);
+}
+
+.convert-button span {
+    margin-left: 8px;
+}
+
+.quick-amounts {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.quick-amounts span {
+    width: 100%;
+    color: #888078;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.quick-btn {
+    border: 1px solid #ECE7DF;
+    background: white;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quick-btn:hover,
+.quick-btn.active {
+    background: #FFF1E9;
+    border-color: #F47A42;
+    color: #F47A42;
+}
+
+.rates-description {
+    color: #888078;
+    font-size: 13px;
+    margin-top: -18px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.rates-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.rate-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 0;
+    border-bottom: 1px solid #F0ECE6;
+}
+
+.rate-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.currency-flag {
+    width: 38px;
+    height: 38px;
+    background: #FAF5EF;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+}
+
+.currency-name strong {
+    display: block;
+    font-size: 14px;
+}
+
+.currency-name small {
+    display: block;
+    margin-top: 4px;
+    color: #99918A;
+    font-size: 11px;
+}
+
+.rate-value {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.rates-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    color: #99918A;
+    font-size: 11px;
+}
+
+.bottom-section {
+    margin-top: 45px;
+    background: #1A1715;
+    color: white;
+    border-radius: 18px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.bottom-section .section-number {
+    color: #F47A42;
+}
+
+.bottom-section h2 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.bottom-section p {
+    color: #AAA39C;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.bottom-stat span {
+    color: #F47A42;
+    font-size: 25px;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer {
+    border-top: 1px solid #E8E2D9;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+footer p {
+    color: #888078;
+    font-size: 11px;
+}
+
+.loading {
+    color: #99918A;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.error-message {
+    color: #D94B42;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 20px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .header-status {
+        font-size: 11px;
+    }
+
+    main {
+        padding: 40px 15px;
+    }
+
+    .converter-card,
+    .rates-card {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .currency-input input,
+    .result {
+        font-size: 23px;
+    }
+
+    .bottom-section {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+}
